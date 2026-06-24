@@ -1,0 +1,47 @@
+name: signbridge
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flutter_tts: ^4.0.2
+  camera: ^0.11.3
+  provider: ^6.1.1
+  path_provider: ^2.1.2
+  path: ^1.9.0
+  cupertino_icons: ^1.0.6
+  tflite_flutter: ^0.12.1
+  hand_landmarker: ^2.2.0
+  permission_handler: ^11.3.1
+  http: ^1.6.0
+  firebase_core: ^4.10.0
+  firebase_auth: ^6.5.2
+  google_sign_in: ^7.2.0
+  speech_to_text: ^7.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.14.3
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/app_icon/app_icon.png
+  adaptive_icon_background: "#121C58"
+  adaptive_icon_foreground: assets/app_icon/app_icon_foreground.png
+  remove_alpha_ios: true
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/keypoint_classifier.tflite
+    - assets/keypoint_classifier_label.csv
+    - assets/signs/
