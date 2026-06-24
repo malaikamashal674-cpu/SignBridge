@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "672629160774",
+    "project_id": "signbridge-58d52",
+    "storage_bucket": "signbridge-58d52.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:672629160774:android:d2c25096577152a4e90347",
+        "android_client_info": {
+          "package_name": "com.example.signbridge"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "672629160774-65j4j3ei9kqg2jh8l7srcq7vv72tgn6o.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.signbridge",
+            "certificate_hash": "2e84d322356a1821756b4b75f7829a5d123144b5"
+          }
+        },
+        {
+          "client_id": "672629160774-9ms0t6te91fj5og6b52espjtcs16k41t.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3PPUqSby2ZLTqvSQSBbwBVf92_4GZrZ8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "672629160774-9ms0t6te91fj5og6b52espjtcs16k41t.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "672629160774-tssm14e6ks0aubsb4o12vro45dk43nmd.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.signbridge"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
